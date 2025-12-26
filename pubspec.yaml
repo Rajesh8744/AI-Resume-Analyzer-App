@@ -1,0 +1,53 @@
+name: ai_resume_analyzer
+description: Free AI Resume Analyzer
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # File handling
+  file_picker: ^10.3.8
+  path_provider: ^2.1.4
+
+  # PDF text extraction
+  read_pdf_text: ^0.3.1
+
+  # UI components
+  fl_chart: ^0.69.0
+  percent_indicator: ^4.2.4
+
+  # Supabase
+  supabase_flutter: ^2.6.0
+
+  # HTTP client
+  http: ^1.2.2
+
+  # Shared Preferences for local storage
+  shared_preferences: ^2.2.2
+
+  # Utilities
+  uuid: ^4.4.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#4361EE"
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/
